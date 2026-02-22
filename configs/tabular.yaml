@@ -1,0 +1,27 @@
+engine: tabular_sklearn
+
+mlflow:
+  experiment_name: "demo-tabular"
+  run_name: "logreg_baseline"
+
+data:
+  source: "sklearn_breast_cancer"
+  # For Kaggle/CSV instead:
+  # source: "csv"
+  # path: "data/raw/train.csv"
+  # target_col: "Survived"
+
+split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+model:
+  type: "logreg"         # logreg | rf
+  params:
+    C: 1.0
+    max_iter: 2000
+    solver: "liblinear"
+
+artifacts:
+  dir: "artifacts/tabular"

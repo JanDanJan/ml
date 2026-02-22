@@ -1,4 +1,12 @@
 mlflow
-scikit-learn
+pyyaml
 pandas
+numpy
 matplotlib
+scikit-learn
+joblib
+fastapi
+uvicorn
+transformers
+datasets
+torch
